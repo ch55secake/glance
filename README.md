@@ -134,7 +134,7 @@ make check
 race-enabled test suite.
 
 GitHub Actions reuses the shared Go build/test, lint, and vulnerability
-workflows from `ch55secake/cheesecake-factory`. A shared release workflow
+workflows from `ch55secake/cheesecake-factory`. The shared Conflux workflow
 publishes builds on pushes to `main` and can also be run manually.
 
 ## Contributing
